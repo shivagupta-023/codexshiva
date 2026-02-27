@@ -1,0 +1,49 @@
+# Shiva | Full Stack Engineer & Web Solutions Provider
+
+A comprehensive profile of Shiva, a New Delhi-based developer specializing in high-performance web applications and creative digital solutions.
+
+## Executive Summary
+Shiva is a highly motivated Full Stack Developer with a passion for building modern, intuitive, and high-performance web applications. Currently serving as a Web Developer Intern at Webkik Services, Shiva combines technical expertise in the MERN stack and Next.js with a keen eye for minimalist, high-impact design.
+
+## Services & Expertise (Freelance & Contract)
+- **Custom Web Development:** End-to-end development of responsive websites using React and Next.js.
+- **Full-Stack Web Applications:** Building scalable applications with Node.js, Express, and MongoDB/Appwrite.
+- **Performance Optimization:** Proven track record of increasing website speed (e.g., 20% improvement for Webkik).
+- **SEO Strategy:** Implementation of advanced SEO techniques (Meta tags, JSON-LD, Sitemaps, Open Graph) to boost search visibility.
+- **Modern UI/UX:** Crafting dark-themed, minimalist interfaces using Tailwind CSS and Three.js animations.
+- **API Integration:** Expert at connecting frontends with AI (Gemini API), Appwrite, and custom REST APIs.
+
+## Technical Stack
+- **Frontend:** React.js, Next.js (App Router/Pages), Tailwind CSS, Three.js, JavaScript (ES6+), TypeScript.
+- **Backend & Database:** Node.js, Express.js, Appwrite (BaaS), MongoDB.
+- **Design:** Figma, Monospace typography, Specific Palette (#EA0B60, Black, White).
+- **DevOps & Tools:** Git, GitHub, Vercel, Postman, Python, Gemini API integration.
+
+## Professional Experience & Education
+- **Web Developer Intern @ Webkik Services (Oct 2025 - Present):** Responsible for UI components, performance tuning, and responsive layouts.
+- **Freelance Developer (2024 - Present):** Delivering custom MERN stack solutions for diverse clients.
+- **BCA Student @ IGNOU (2023 - 2026):** Pursuing Bachelor of Computer Applications with a focus on core software engineering principles.
+- **Certifications:** Diploma in Computer Application & Programming (1.5 years, 'Very Good' grade); HP LIFE AI for Business Professionals.
+
+## Key Projects
+- **CodeX AI:** A sophisticated chatbot interface utilizing the Gemini API for intelligent interactions.
+- **Study Hub:** A comprehensive platform designed for educational content and student resources.
+- **Whispa:** A full-stack application built with React and Appwrite.
+- **Portfolio (codexshiva.vercel.app):** A high-end interactive portfolio featuring Three.js and custom branding.
+- **Oceanic 5 Solutions:** Frontend migration and modern web implementation.
+
+## Design Philosophy
+Shiva follows a "Modern Minimalist" approach. Key design identifiers include:
+- Strict use of Dark Mode backgrounds.
+- High-contrast accents using #EA0B60 (Pink).
+- Heavy reliance on Monospace fonts for a technical, "code-centric" aesthetic.
+- Emphasis on performance and smooth transitions.
+
+## Contact & Social Identity
+- **Primary Email:** shivagupta2580g@gmail.com
+- **Phone/WhatsApp:** +91 81308 22748
+- **Location:** New Delhi, India
+- **Portfolio:** https://codexshiva.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/shiva-gupta-9a9183317/
+- **Instagram:** https://www.instagram.com/codex_23/
+- **GitHub:** https://github.com/shivagupta-023/

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* ------------------------------------------
+   GLOBAL SMOOTH SCROLL
+------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------------------
+   TAILWIND CORE LAYERS
+------------------------------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------
+   GLOBAL FONTS (BASE STYLES)
+------------------------------------------- */
+
+  @layer base {
+  html {
+    font-family: 'Inter', sans-serif; /* Paragraph font */
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif; /* Headings font */
+  }
+
+
+  /* Code blocks */
+  code, pre, .font-mono {
+    font-family: 'Fira Code', monospace;
+  }
+}
+
+/* ------------------------------------------
+   🌟 CUSTOM THEME (Tailwind v4: @theme)
+------------------------------------------- */
+
+@theme {
+  /* ---------- FONT FAMILY ---------- */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-ui: "Manrope", sans-serif;
+
+  /* ---------- DARK MODE COLORS ---------- */
+  --color-dark-bg: #0d0d0d;
+  --color-dark-card: #1a1a1a;
+  --color-dark-soft: #121212;
+
+  /* ---------- LIGHT MODE COLORS ---------- */
+  --color-light-bg: #f8f9fa;
+  --color-light-card: #ffffff;
+
+  /* ---------- ACCENT COLORS ---------- */
+  --color-accent-blue: #00e5ff;
+  --color-accent-pink: #ff4dff;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-glow-blue: 0 0 15px #00e5ff60;
+  --shadow-glow-pink: 0 0 15px #ff4dff60;
+  --shadow-card: 0 0 25px rgba(0, 0, 0, 0.15);
+
+  /* ---------- ANIMATIONS ---------- */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
