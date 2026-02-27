@@ -45,7 +45,7 @@ const About = ({ darkMode }) => {
   const [rotation, setRotation] = useState({ x: 0, y: 0 });
   const [activeIndex, setActiveIndex] = useState(-1);
 
-  // MOBILE SCROLL ACTIVE HIGHLIGHT
+  // MOBILE SCROLL HIGHLIGHT
   useEffect(() => {
     const handleScroll = () => {
       if (window.innerWidth > 768) return;
